@@ -1,6 +1,6 @@
 # omen-protocol
 
-Shared Omen prediction market contracts and recovery skills for [Open Autonomy](https://github.com/valory-xyz/open-autonomy) agents. Consolidates the packages used by [valory-xyz/trader](https://github.com/valory-xyz/trader), [valory-xyz/market-creator](https://github.com/valory-xyz/market-creator), and [valory-xyz/market-resolver](https://github.com/valory-xyz/market-resolver) so they are sourced from one canonical upstream.
+Shared Omen prediction market contracts and recovery skills for [Open Autonomy](https://github.com/valory-xyz/open-autonomy) agents. Consolidates the packages used by [valory-xyz/trader](https://github.com/valory-xyz/trader), `market-creator`, and `market-resolver` so they are sourced from one canonical upstream.
 
 ## What's in this repo
 
